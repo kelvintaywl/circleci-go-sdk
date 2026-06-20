@@ -1,6 +1,6 @@
 module github.com/kelvintaywl/circleci-go-sdk
 
-go 1.19
+go 1.23.0
 
 require (
 	github.com/go-openapi/errors v0.20.3
@@ -26,7 +26,7 @@ require (
 	github.com/mitchellh/mapstructure v1.4.3 // indirect
 	github.com/oklog/ulid v1.3.1 // indirect
 	github.com/opentracing/opentracing-go v1.2.0 // indirect
-	go.mongodb.org/mongo-driver v1.10.0 // indirect
+	go.mongodb.org/mongo-driver v1.17.7 // indirect
 	go.opentelemetry.io/otel v1.11.1 // indirect
 	go.opentelemetry.io/otel/trace v1.11.1 // indirect
 	golang.org/x/net v0.38.0 // indirect
